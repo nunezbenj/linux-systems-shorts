@@ -3,7 +3,7 @@
 #   make                                  -> native build (uses gcc)
 #   make CROSS_COMPILE=aarch64-linux-gnu- -> cross build for target
 
-CROSS_COMPILE ?= aarch64-none-linux-gnu-
+CROSS_COMPILE ?=
 CC      := $(CROSS_COMPILE)gcc
 CFLAGS  := -g -O0 -Wall -Wextra
 TARGET  := segfaulter

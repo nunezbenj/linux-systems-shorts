@@ -1,14 +1,14 @@
 CROSS_COMPILE ?=
 CC      := $(CROSS_COMPILE)gcc
 CFLAGS  := -g -O0 -Wall -Wextra
-TARGET  := r4 
+TARGETS := r1_sleep r2_sleep r3_sleep r4_sleep
 
 .PHONY: all clean
 
-all: $(TARGET)
+all: $(TARGETS)
 
-$(TARGET): r4_sleep.c
+%: %.c
 	$(CC) $(CFLAGS) -o $@ $< -lrt -pthread
 
 clean:
-	rm -f $(TARGET) core core.*
+	rm -f $(TARGETS) r4 core core.*

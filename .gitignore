@@ -8,3 +8,11 @@ core
 sparce
 buffer-overrun/bufferoverrun
 buffer-overrun/bufferoverrun
+/readfile
+/readfile_simple
+/sparcefile
+/timer_thread
+segfaulter/segfaulter
+sighandler/sighandler
+time/r?_sleep
+time/r4
