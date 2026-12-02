@@ -1,0 +1,8 @@
+*.o
+*.a
+*.so
+*.out
+*.gch
+core
+*.core
+sparce
