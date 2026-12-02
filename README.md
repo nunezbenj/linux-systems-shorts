@@ -13,8 +13,8 @@ Needs only `build-essential` and `gdb`:
 
     sudo apt install -y build-essential gdb
 
-Run `make` inside a snippet directory, or `make` at the top level for the
-loose `.c` files.
+Run `make` at the top level to build everything, or inside any snippet
+directory to build just that one.
 
 ## Snippets
 
@@ -24,10 +24,9 @@ loose `.c` files.
 | `segfaulter/` | Core dumps, `gdb` backtrace and locals |
 | `sighandler/` | Signal handlers, `volatile sig_atomic_t` flags |
 | `time/` | Periodic work four ways: `sleep`, `nanosleep`, `SIGEV_SIGNAL`, `SIGEV_THREAD` (`r1`..`r4`) |
-| `timer_thread.c` | POSIX timer with `SIGEV_THREAD`, one thread per expiry |
-| `readfile.c`, `readfile_simple.c` | `read()` loops; `emptyfile.txt` is test input |
-| `run-pipe-read.sh`, `run-pipe-read-nonblocking.sh` | Blocking vs non-blocking reads from a pipe |
-| `sparcefile.c` | Sparse files: apparent size vs allocated blocks |
+| `timer_thread/` | POSIX timer with `SIGEV_THREAD`, one thread per expiry |
+| `readfile/` | `read()` loops, blocking vs non-blocking reads from a pipe (`run-pipe-read*.sh`); `emptyfile.txt` is test input |
+| `sparcefile/` | Sparse files: apparent size vs allocated blocks |
 
 ## Debugging in VS Code
 
