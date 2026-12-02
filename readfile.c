@@ -52,7 +52,7 @@ int main(int argc, char **argv) {
                 } else if (readlen == 0) {
                     printf("Read 0 bytes (empty file)\n");
                 }
-                usleep(2000000);  // Sleep for 2000 milliseconds before next read attempt
+                sleep(2);  // Sleep for 2 seconds before next read attempt
             }
             close(fd);
         }
